@@ -1,13 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 body {
-    color: #F9FAF8;
     font-family: Roboto;
+    text-align: center;
 }
 
 
 .header, .section {
     background: #1F2937;
+    text-align: left;
+    color: #F9FAF8;
     padding: 10px;
     display: flex;
     justify-content: space-between;
@@ -25,7 +27,26 @@ ul {
     gap: 16px;
 }
 
+img {
+    width: 100px;
+    height: 100px;
+}
+
 .logo {
     font-size: 24px;
 
+}
+
+.title {
+    margin-bottom: 32px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 52px;
+    
+}
+.info {
+    max-width: 200px;
 }
