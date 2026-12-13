@@ -10,7 +10,6 @@ body {
     background: #1F2937;
     text-align: left;
     color: #F9FAF8;
-    padding: 10px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -34,19 +33,56 @@ img {
 
 .logo {
     font-size: 24px;
+    font-weight: bold;
 
 }
 
 .title {
-    margin-bottom: 32px;
+    font-size: 24px;
+    margin-top: 32px;
+    font-weight: bold;
 }
 
 .container {
     display: flex;
     justify-content: center;
+    margin: 40px;
     gap: 52px;
     
 }
 .info {
     max-width: 200px;
+}
+
+.quote {
+    background: #E5E7EB;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font: italic;
+    margin-bottom: 40px;
+}
+p {
+    font-weight: bold;
+}
+
+.action {
+    background-color: #3882F6;
+    font-size: 16px;
+    color: #F9FAF8;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+}
+
+.button {
+    background-color: #3882F6;
+    margin-top: 20px;
+}
+
+.footer {
+    background: #1F2937;
+    color: #F9FAF8;
+    padding: 1px;
 }
